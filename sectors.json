@@ -2,35 +2,35 @@
   "sectors": [
     {
       "name": "Information Technology",
-      "weight": 35.16
+      "weight": 35.02
     },
     {
       "name": "Financials",
-      "weight": 12.33
+      "weight": 12.32
     },
     {
       "name": "Health Care",
-      "weight": 10.37
+      "weight": 10.41
     },
     {
       "name": "Consumer Discretionary",
-      "weight": 9.78
+      "weight": 9.81
     },
     {
       "name": "Communication Services",
-      "weight": 9.4
+      "weight": 9.46
     },
     {
       "name": "Industrials",
-      "weight": 8.43
+      "weight": 8.38
     },
     {
       "name": "Consumer Staples",
-      "weight": 5.12
+      "weight": 5.15
     },
     {
       "name": "Energy",
-      "weight": 3.69
+      "weight": 3.73
     },
     {
       "name": "Utilities",
@@ -38,12 +38,12 @@
     },
     {
       "name": "Real Estate",
-      "weight": 1.92
+      "weight": 1.91
     },
     {
       "name": "Materials",
-      "weight": 1.68
+      "weight": 1.69
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }
